@@ -29,18 +29,18 @@ Hi! I'm **Abdur Rahaman Shihab** 👋
 
 ## 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shihabusa&theme=radical&hide_border=false&include_all_commits=true&count_private=true" height="165" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Shihabusa&theme=radical&hide_border=false" height="165" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Shihabusa&theme=radical&hide_border=false&include_all_commits=true&count_private=true" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shihabusa&theme=radical&hide_border=false" height="165" />
 </div>
 <br/>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shihabusa&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="165" />
-  <img src="https://github-contributor-stats.vercel.app/api?username=Shihabusa&limit=5&theme=radical&combine_all_yearly_contributions=true" height="165" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Shihabusa&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="165" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shihabusa&theme=react-dark&bg_color=141321&color=fe428e&line=a9fef7&point=f8d847&area=true&hide_border=false" height="220" />
 </div>
 
 ## 🏆 GitHub Trophies
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Shihabusa&theme=radical&no-frame=false&no-bg=false&margin-w=4" />
+  <img src="https://github-trophies.vercel.app/?username=Shihabusa&theme=radical&no-frame=false&no-bg=false&margin-w=4" />
 </div>
 
 ---
@@ -48,5 +48,5 @@ Hi! I'm **Abdur Rahaman Shihab** 👋
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
   <br/><br/>
-  <img src="https://visitcount.itsvg.in/api?id=Shihabusa&icon=4&color=6" />
+  <img src="https://komarev.com/ghpvc/?username=Shihabusa&label=PROFILE+VIEWS&color=fe428e&style=for-the-badge" />
 </div>
